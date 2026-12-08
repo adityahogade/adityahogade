@@ -1,24 +1,25 @@
- <div align="center">
+```markdown
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aditya%20Hogade&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20DSA&descAlignY=60&descColor=a78bfa&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aditya%20Hogade&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20%C2%B7%20Python%20%C2%B7%20Spring%20Boot&descAlignY=60&descColor=a78bfa&animation=fadeIn" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Java+Developer;Java+%7C+Spring+Boot+%7C+MySQL;Data+Structures+%26+Algorithms;Python;Building+Scalable+Backend+Applications;Always+Learning+%7C+Always+Building" alt="Typing SVG"/>
+<a href="https://readme-typing-svg.demolab.com/">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+SDE+Intern;Java+%7C+Python+%7C+C+Developer;Spring+Boot+%7C+MySQL+%7C+REST+APIs;Data+Structures+%26+Algorithms;Building+Scalable+Backend+Applications" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/adityahogade">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/">
+<a href="https://linkedin.com/in/aditya-hogade-165b7b265">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://leetcode.com/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+<a href="https://github.com/adityahogade">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=adityahogade&label=Profile+Views&color=7c3aed&style=flat" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=adityahogade&label=Profile+Views&color=7c3aed&style=flat"/>
 
 </div>
 
@@ -36,20 +37,18 @@ public class Engineer {
     public static void main(String[] args) {
 
         String name = "Aditya Hogade";
-
         String role = "Aspiring Software Development Engineer";
-
         String location = "India 🇮🇳";
-
-        String education = "B.Tech AI & Data Science | 2027";
+        String education = "B.Tech AI & DS | 2027";
 
         List<String> skills = List.of(
+            "C",
+            "Python",
             "Java",
             "Core Java",
             "Data Structures & Algorithms",
             "Spring Boot",
             "JavaScript",
-            "Python",
             "MySQL",
             "REST APIs"
         );
@@ -71,16 +70,16 @@ public class Engineer {
 
 ---
 
-## 🏆 Problem Solving & DSA
+## 🏆 Competitive Programming
 
 <div align="center">
 
-| Platform | Focus |
+| Platform | Achievement |
 |:---:|:---:|
-| 🟡 **LeetCode** | Data Structures & Algorithms |
-| 🟢 **HackerRank** | Problem Solving |
-| 💻 **Java** | Core Java & Competitive Programming |
-| 🧠 **CS Fundamentals** | OOP, DBMS, OS & Computer Networks |
+| 🟡 LeetCode | Data Structures & Algorithms |
+| 🟢 HackerRank | 5-Star Problem Solving |
+| 💻 Java | Competitive Programming |
+| 🧠 CS Fundamentals | OOP, DBMS, OS & CN |
 
 </div>
 
@@ -92,8 +91,9 @@ public class Engineer {
 
 **Programming Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
@@ -131,51 +131,35 @@ public class Engineer {
 
 ## 🚀 Featured Projects
 
-<div align="center">
+### 📅 Schedulix — Scheduling Management System
 
-### 📅 Schedulix — Java-Based Scheduling System
+> A Java-based scheduling application built with Spring Boot. Designed with a structured backend architecture, PostgreSQL database integration, Hibernate and Flyway database migrations.
 
-</div>
-
-> A Java and Spring Boot-based scheduling project designed to manage scheduling operations through a structured backend architecture. Uses PostgreSQL for persistent data storage, Flyway for database migrations, and Hibernate for database integration.
-
-`Java` `Spring Boot` `PostgreSQL` `Flyway` `Hibernate` `Maven`
+`Java` `Spring Boot` `PostgreSQL` `Hibernate` `Flyway` `Maven`
 
 ---
 
-<div align="center">
-
 ### 🧠 CareerMind — AI-Powered Resume Analysis Platform
 
-</div>
-
-> A full-stack resume analysis platform that evaluates resumes against job descriptions. Uses semantic embeddings and cosine similarity to calculate ATS matching scores and identify skill gaps. Integrates a Java Spring Boot backend with a Python FastAPI NLP service.
+> A full-stack resume analysis platform that evaluates resumes against job descriptions using semantic embeddings and cosine similarity. Generates ATS matching scores and identifies skill gaps through an integrated Java Spring Boot backend and Python FastAPI NLP service.
 
 `Java` `Spring Boot` `Python` `FastAPI` `React` `MySQL` `NLP`
 
 ---
 
-<div align="center">
-
 ### 🌐 LocalLoop — Local Services Marketplace
 
-</div>
+> A full-stack platform connecting customers with local service providers for milk delivery, tiffin services and drinking water. Includes customer, provider and admin workflows with authentication, service management and REST APIs.
 
-> A full-stack platform connecting customers with local service providers for milk delivery, tiffin services, and drinking water. Includes customer, provider, and admin workflows with authentication, service management, and REST APIs.
+🔗 [Live Demo](https://ambitious-beach-0d88a1600.5.azurestaticapps.net/)
 
-**Live Demo:** https://ambitious-beach-0d88a1600.5.azurestaticapps.net/
-
-**Repository:** https://github.com/adityahogade/LocalLoop1
+🔗 [GitHub Repository](https://github.com/adityahogade/LocalLoop1)
 
 `React` `Node.js` `Express.js` `MySQL` `JavaScript` `REST API`
 
 ---
 
-<div align="center">
-
 ### 🌾 FarmGenius — Smart Agriculture Platform
-
-</div>
 
 > An agriculture-focused application combining plant disease detection using image analysis and crop yield prediction using machine learning. Also provides farmer registration and agricultural equipment rental functionality.
 
@@ -183,13 +167,9 @@ public class Engineer {
 
 ---
 
-<div align="center">
-
 ### 🎓 E-Course Platform — Full Stack Web Application
 
-</div>
-
-> A full-stack learning platform with dedicated student and administrator dashboards. Implements JWT-based authentication, role-based authorization, course management, and RESTful APIs with a MySQL database.
+> A full-stack learning platform with dedicated student and administrator dashboards. Implements JWT-based authentication, role-based authorization, course management and RESTful APIs with a MySQL database.
 
 `React` `Node.js` `Express.js` `MySQL` `JWT` `JavaScript`
 
@@ -197,12 +177,14 @@ public class Engineer {
 
 ## 💼 Experience
 
-**Software Development Intern — SunbeamInfo**  
+**Software Development Intern — SunbeamInfo**
+
 *December 2025 – January 2026 | Pune*
 
 > Worked on full-stack web application development using React.js, Node.js, Express.js and MySQL. Developed an E-Course platform with authentication, role-based access, REST APIs and database integration.
 
-**Software Development Intern — ITJOBXS**  
+**Software Development Intern — ITJOBXS**
+
 *February 2025 – May 2025 | Remote*
 
 > Worked on web application development using HTML, CSS, JavaScript, Bootstrap, PHP and MySQL. Implemented backend functionality, database operations, CRUD features and UI improvements.
@@ -211,16 +193,22 @@ public class Engineer {
 
 ## 🎓 Education
 
-**B.Tech – Artificial Intelligence & Data Science**  
-DKTE's Textile and Engineering Institute, Ichalkaranji  
+**B.Tech — Artificial Intelligence & Data Science**
+
+DKTE's Textile and Engineering Institute, Ichalkaranji
+
 2024 – 2027 | 8.13 CGPA
 
-**Diploma – Artificial Intelligence & Machine Learning**  
-Sharad Institute of Technology Polytechnic, Yadrav  
+**Diploma — Artificial Intelligence & Machine Learning**
+
+Sharad Institute of Technology Polytechnic, Yadrav
+
 2021 – 2024 | 88.11%
 
-**Secondary School**  
-Vyankatrao High School, Ichalkaranji  
+**Secondary School**
+
+Vyankatrao High School, Ichalkaranji
+
 2021 | 81%
 
 ---
@@ -256,3 +244,4 @@ Vyankatrao High School, Ichalkaranji
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer&text=Open%20to%20Software%20Engineering%20Opportunities&fontSize=20&fontColor=a78bfa&fontAlignY=65"/>
 
 </div>
+```
