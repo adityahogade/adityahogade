@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aditya%20Hogade&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20%C2%B7%20Python%20%C2%B7%20Spring%20Boot&descAlignY=60&descColor=a78bfa&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Aditya%20Hogade&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20Intern%20%7C%20Java%20%C2%B7%20Python%20%C2%B7%20Spring%20Boot&descAlignY=60&descColor=a78bfa&animation=fadeIn" width="100%"/>
 
 <a href="https://readme-typing-svg.demolab.com/">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Software+Engineer+Intern;Java+%7C+Python+%7C+C+Developer;Spring+Boot+%7C+MySQL+%7C+REST+APIs;Data+Structures+%26+Algorithms;Building+Scalable+Backend+Applications" alt="Typing SVG"/>
